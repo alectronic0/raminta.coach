@@ -69,11 +69,6 @@ jobs:
         id: deployment
         uses: actions/deploy-pages@v4
 
-      - name: Ping Google Search Console
-        run: |
-          curl -s "https://www.google.com/ping?sitemap=https://raminta.coach/sitemap.xml" -o /dev/null
-          echo "Sitemap pinged: https://raminta.coach/sitemap.xml"
-
 #   terraform:
 #     name: Deploy Worker via Terraform
 #     runs-on: ubuntu-latest
